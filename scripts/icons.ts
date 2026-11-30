@@ -28,6 +28,7 @@ const toCopy = {
   threads: 'brands/square-threads',
   tiktok: 'brands/tiktok',
   url: 'solid/link',
+  viber: 'brands/viber',
   youtube: 'brands/square-youtube',
   whatsapp: 'brands/square-whatsapp',
   x: 'brands/square-x-twitter',
