@@ -18,6 +18,31 @@ _Breaking changes, which may affect downstream projects, are marked with a_ ⚠�
 
 [#xxx]: https://github.com/osmlab/osm-community-index/issues/xxx
 -->
+# 7.1.0
+##### 2026-Dec-29
+* Support new resource type: `viber` ([#863])
+* Added:
+  * OpenStreetMap Myanmar Viber group ([#888])
+  * OSM Syria community forum ([#889])
+  * OpenStreetMap Slovenia Matrix ([#887])
+  * Thailand and Bangkok wiki pages, and YouthMappers chapter at Srinakharinwirot University ([#886])
+* Updated:
+  * Rename the `middle-east` resource folder to `west-asia`, and move Syria into it ([#890], [#897])
+  * Fix typo in Abia State University YouthMappers description ([#896])
+* Removed:
+  * Inactive OSM Iran Telegram ([#894])
+
+[#863]: https://github.com/osmlab/osm-community-index/issues/863
+[#886]: https://github.com/osmlab/osm-community-index/issues/886
+[#887]: https://github.com/osmlab/osm-community-index/issues/887
+[#888]: https://github.com/osmlab/osm-community-index/issues/888
+[#889]: https://github.com/osmlab/osm-community-index/issues/889
+[#890]: https://github.com/osmlab/osm-community-index/issues/890
+[#894]: https://github.com/osmlab/osm-community-index/issues/894
+[#896]: https://github.com/osmlab/osm-community-index/issues/896
+[#897]: https://github.com/osmlab/osm-community-index/issues/897
+
+
 # 7.0.0
 ##### 2026-Nov-14
 * ⚠️ Published as an ES module only ([#885])
