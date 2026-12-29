@@ -9,8 +9,8 @@ export type OciResourceType =
   | 'instagram' | 'irc' | 'linkedin' | 'mailinglist' | 'mastodon'
   | 'matrix' | 'meetup' | 'newsletter' | 'osm' | 'osm-lc'
   | 'reddit' | 'signal' | 'slack' | 'telegram' | 'threads'
-  | 'tiktok' | 'twitter' | 'url' | 'whatsapp' | 'wiki' | 'x'
-  | 'xmpp' | 'youthmappers' | 'youtube' | 'zulip';
+  | 'tiktok' | 'twitter' | 'url' | 'viber' | 'whatsapp' | 'wiki'
+  | 'x' | 'xmpp' | 'youthmappers' | 'youtube' | 'zulip';
 
 
 /** String fields that may appear on a resource item. */
