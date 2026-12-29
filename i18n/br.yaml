@@ -85,6 +85,7 @@ br:
     openstreetmapguinea: OpenStreetMap Ginea
     openstreetmaphaiti: OpenStreetMap Haiti
     openstreetmaphamburg: OpenStreetMap Hamburg
+    openstreetmaphonduras: OpenStreetMap Honduras
     openstreetmaphongkong: OpenStreetMap Hong Kong
     openstreetmaphungary: OpenStreetMap Hungaria
     openstreetmapiceland: OpenStreetMap Island
@@ -129,6 +130,7 @@ br:
     openstreetmaprdc: OpenStreetMap RDK
     openstreetmaprennes: OpenStreetMap Roazhon
     openstreetmapreunion: OpenStreetMap Ar Reünion
+    openstreetmaprheinneckar: OpenStreetMap Rhein Neckar
     openstreetmapromania: OpenStreetMap Roumania
     openstreetmaprussia: OpenStreetMap Rusia
     openstreetmapsaudiarabia: OpenStreetMap Arabia Saoudat
@@ -138,6 +140,7 @@ br:
     openstreetmapsudan: OpenStreetMap Soudan
     openstreetmapsweden: OpenStreetMap Sveden
     openstreetmapswitzerland: OpenStreetMap Suis
+    openstreetmapsyria: OpenStreetMap Siria
     openstreetmaptunisia: OpenStreetMap Tunizia
     openstreetmapturin: OpenStreetMap Torino
     openstreetmapturkey: OpenStreetMap Turkia
@@ -150,10 +153,15 @@ br:
     openstreetmapwarszawa: OpenStreetMap Varsovia
     openstreetmapwestbengal: OpenStreetMap Kornôg Bengal
     openstreetmapwesternsahara: OpenStreetMap Sahara ar C'hornôg
+    osmaschaffenburgandumgebung: OSM Aschaffenburg hag Umgebung
     osmcolombia: OSM Colombia
+    osmewikiemiliaromagna: OSM ha Wiki Emilia-Romagna
     osmnelson: OSM Nelson
+    osmsheffield: OSM Sheffield
+    osmveneto: OSM Veneto
     swissopenstreetmap: OpenStreetMap Bro-Suis
     tadeomappers: TadeoMappers
+    wikimediaandosminsicily: Wikimedia & OSM e Sikilia
   _defaults:
     aparat:
       name: "{community} war Aparat"
@@ -227,8 +235,11 @@ br:
     twitter:
       name: "{community} war X"
       description: Heuilhit ac'hanomp war X
+      url: "https://x.com/{account}"
     url:
       name: "{community}"
+    whatsapp:
+      name: "WhatsApp {community}"
     wiki:
       name: "WikiProject {community}"
     x:
@@ -264,8 +275,12 @@ br:
     extendedDescription: "M'ho peus c'hoant da wellaat ha diorren kumuniezh kartennourien Belgia ha treiñ muioc'h a dud da bezañ sot gant a gartennouriezh, OpenStreetMap Belgia 'zo al lec'h evidoc'h!"
   be-discourse:
     description: Forom kartennourien OpenStreetMap Belgia
+  be-github:
+    description: "Kont GitHub {community}"
   be-matrix:
     description: Kement kartennour·ez 'zo deuet mat!
+  be-newsletter:
+    description: Lizher-kelaouiñ kumuniezh Belgia
   bg-wiki:
     description: Pajenn Wikiproject evit Bulgaria
   bo-facebook-group:
@@ -341,6 +356,8 @@ br:
     description: "Saloñs OpenStreetMap CZ, liammet ouzh Discord, IRC, Matrix ha Telegram"
   de-aachen-wiki:
     description: "Pajenn Wiki {community}"
+  de-aschaffenburg-signal:
+    description: OpenStreetMap en Aschaffenburg hag Umgebung
   de-berlin-mailinglist:
     name: Lizher-kelaouiñ Berlin
   de-berlin-wiki:
@@ -378,6 +395,13 @@ br:
   de-ostwestfalen-lippe-mailinglist:
     name: Lizher-kelaouiñ OWL
     description: Hemañ 'zo lizher-kelaouiñ kumuniezh OSM Ostwestfalen-Lippe
+  de-rheinneckar-matrix:
+    description: Chadenn Matrix evit kartennourien hag implijerien OpenStreetMap e korn-bro Rhein-Neckar
+  de-rheinneckar-meetup:
+    name: OpenStreetMap Rhein Neckar
+    description: Kartennourien hag implijerien OpenStreetMap e korn-bro Rhein-Neckar
+  de-signal:
+    name: Signal OpenStreetMap D-A-CH (Alamagn-Aostria-Suis)
   de-stuttgart-mailinglist:
     name: Lizher-kelaouiñ Stuttgart ha Baden-Württemberg
   de-stuttgart-meetup:
@@ -456,6 +480,8 @@ br:
     description: Ni a sikour diorren ha gwellaat OpenStreetMap en Island.
   it-chapter:
     description: Ni a sikour diorren ha gwellaat OpenStreetMap en Italia.
+  it-discourse:
+    description: Forom kartennourien OpenStreetMap Italia
   ivides_website:
     description: "Plediñ a reomp gant an diorren, ar c'hartennaouiñ ha skoazell kumuniezh OpenStreetMap war hir dermen."
   ko-facebook:
@@ -490,6 +516,7 @@ br:
     description: Kont Twitter Mapeado Colaborativo / Geoinquietos Zaragoza
   MapLYH:
     name: MapLYH
+    description: "Tud troet gant OpenStreetMap e korn-bro Lynchburg, Virjinia"
   maptime-bogota-facebook:
     description: Ni 'zo ur strollad a dud dedennet da gartennaouiñ Bogotá hag he c'horn-bro e OpenStreetMap.
   maptime-bogota-github:
@@ -527,6 +554,8 @@ br:
     description: Kement kartennour·ez 'zo deuet mat!
   np-facebook:
     extendedDescription: "O kartennaouiñ e Nepal? Goulennoù ho peus pe c'hoant ho peus da gejañ gant ar gumuniezh amañ? Deuit ganeomp war {url}. Pep hini 'zo deuet mat!"
+  Open-Source-San-Jose-Bluesky:
+    description: Heuilhit Open Source San José war Bluesky.
   Open-Source-San-Jose-Discord:
     name: Discord Open Source San José
     description: "Kejit gant kartennourien ha kartennourezed all war zDiscord! Goude bezañ bet lakaet hoc'h anv, adkavit ar chadenn #\U0001F5FAopenstreetmap."
@@ -644,6 +673,12 @@ br:
     description: Gwellaat OpenStreetMap tro-dro da Roma
   OSM-Seattle:
     description: Kartennour·ien/ezed hag implijer·ien/ezed OpenStreetMap e korn-bro Seattle
+  osm-sheffield-matrix:
+    name: Matrix OSM Sheffield
+  osm-syria-github:
+    description: "Deuit da godañ ganeomp! {url}"
+  osm-syria-wiki:
+    description: Pajenn Wiki OpenStreetMap evit Siria.
   OSM-Tampa-Bay:
     name: OpenStreetMap Bae Tampa
     description: Kartennour·ien/ezed hag implijer·ien/ezed OpenStreetMap e bae Tampa
@@ -665,8 +700,14 @@ br:
     description: Ho kumuniezh kartennaouiñ OSM evit rannvro Salt Lake City
   OSM-Wyoming:
     description: Kartennour·ien/ezed hag implijer·ien/ezed OpenStreetMap e Wyoming
+  osmcz-twitter:
+    description: Heuilhit ar gumuniezh tchekat war X - gant ar WeeklyOSM troet ouzhpenn!
   OSMF:
     name: Diazezadur OpenStreetMap
+  OSMFR-Mastodon:
+    name: "Kont Mastodon OpenStreetMap Frañs"
+  osmmalaga-zulip:
+    description: Strollad lec'hel OpenStreetMap e Málaga
   ph-facebook-group:
     name: "Strollad Facebook {community}"
   PHXGeo-meetup:
@@ -733,6 +774,8 @@ br:
     extendedDescription: "Emezelit ouzh #{account} war irc.freenode.org"
   vn-wiki:
     description: "Pajenn Wiki {community}"
+  wales:
+    description: Ni a sikour diorren ha gwellaat OpenStreetMap e Bro-Gembre.
   YerCizenler-TR:
     description: Kevredigezh Yer Çizenler Mapping for Everyone
   ym-AASTU:
@@ -748,6 +791,7 @@ br:
   ym-Busitema-University:
     description: Kevrenn YouthMappers skol-veur Busitema
   ym-Central-Washington-University:
+    name: Klub Geografiezh
     description: Kevrenn YouthMappers skol-veur Kreiz-Washington
   ym-Clemson-University:
     name: Kartennour·ien/ezed Clemson
@@ -789,6 +833,7 @@ br:
   ym-Jacksonville-State-University:
     description: Kevrenn YouthMappers skol-veur-stad Jacksonville
   ym-Jahangirnagar-University:
+    name: "YouthMappers en IRS, skol-veur Jahangirnagar"
     description: Kevrenn YouthMappers skol-veur Jahangirnagar
   ym-Kansas-State-University:
     name: "Gamma Theta Upsilon: kevrenn Beta Psi"
@@ -817,6 +862,7 @@ br:
   ym-Ohio-Wesleyan-University:
     description: Kevrenn YouthMappers skol-veur Ohio Wesleyan
   ym-Oklahoma-State-University:
+    name: Klub Geografiezh
     description: Kevrenn YouthMappers skol-veur-stad Oklahoma
   ym-Oregon-State-University:
     name: YouthMappers e skol-veur stad Oregon
@@ -846,6 +892,8 @@ br:
     description: Kevrenn YouthMappers skol-veur Costa Rica
   ym-Universidad-de-La-Guajira:
     description: Kevrenn YouthMappers skol-veur La Guajira
+  ym-Universidad-de-Los-Andes:
+    description: Kevrenn YouthMappers skol-veur Los Andes
   ym-Universidad-de-Puerto-Rico-Rio-Piedras:
     name: YouthMappers UPR
   ym-Universidad-de-San-Buenaventura:
@@ -883,9 +931,12 @@ br:
     description: Kevrenn YouthMappers skol-veur Keresk (Exeter)
   ym-University-of-Ghana:
     name: YouthMappers skol-veur Ghana
+    description: Kevrenn YouthMappers skol-veur Ghana
   ym-University-of-Liberia-YouthMappers:
     name: YouthMappers e skol-veur Liberia
     description: Kevrenn YouthMappers skol-veur Liberia
+  ym-University-of-Maryland-College-Park:
+    name: Klub Geografiezh
   ym-University-of-Mines-and-Technology:
     name: YouthMappers e UMaT
   ym-University-of-Nairobi:
@@ -896,6 +947,7 @@ br:
     name: LionMappersTeam (LMT) Nsukka
     description: "Kevrenn YouthMappers skol-veur Nigeria, Nsukka"
   ym-University-of-North-Texas:
+    name: Klub Geografiezh UNT
     description: Kevrenn YouthMappers skol-veur Texas an Norzh
   ym-University-of-Northern-Colorado:
     description: Kevrenn YouthMappers skol-veur Kolorado an Norzh
@@ -918,6 +970,7 @@ br:
   ym-University-of-Warwick:
     description: Kevrenn YouthMappers skol-veur Warwick
   ym-University-of-Wyoming:
+    name: Gamma Theta Upsilon/Klub Geografiezh
     description: Kevrenn YouthMappers skol-veur Wyoming
   ym-University-of-Zimbabwe:
     description: Kevrenn YouthMappers skol-veur Zimbabwe
@@ -925,5 +978,7 @@ br:
     name: Kartennour·ien/ezed traoñienn ar Hudson
   ym-Villanova-University:
     description: Kevrenn YouthMappers skol-veur Villanova
+  ym-Western-Michigan-University:
+    name: Klub Geografiezh
   ym-Yarmouk-University:
     description: Kevrenn YouthMappers skol-veur Yarmouk

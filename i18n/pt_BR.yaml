@@ -6,6 +6,7 @@ pt_BR:
     mapeadoresivides: Mapeadores IVIDES
     mappingbotswana: Mapeando Botsuana
     maptimebogota: MaptimeBogota
+    mapwyrcymru: Mapwyr Cymru
     opensourcesanjose: Open Source San José
     openstreetmap: OpenStreetMap
     openstreetmapaachen: OpenStreetMap Aachen
@@ -87,6 +88,7 @@ pt_BR:
     openstreetmapguinea: OpenStreetMap Guiné
     openstreetmaphaiti: OpenStreetMap Haiti
     openstreetmaphamburg: OpenStreetMap Hamburgo
+    openstreetmaphonduras: OpenStreetMap Honduras
     openstreetmaphongkong: OpenStreetMap Hong Kong
     openstreetmaphungary: OpenStreetMap Hungria
     openstreetmapiceland: OpenStreetMap Islândia
@@ -125,6 +127,7 @@ pt_BR:
     openstreetmapmalaysia: OpenStreetMap Malásia
     openstreetmapmali: OpenStreetMap Mali
     openstreetmapmalta: OpenStreetMap Malta
+    openstreetmapmarche: OpenStreetMap Marche
     openstreetmapmauritania: OpenStreetMap Mauritânia
     openstreetmapmecklenburgvorpommern: OpenStreetMap Mecklenburg-Vorpommern
     openstreetmapmexico: OpenStreetMap México
@@ -177,6 +180,7 @@ pt_BR:
     openstreetmapsudan: OpenStreetMap Sudão
     openstreetmapsweden: OpenStreetMap Suécia
     openstreetmapswitzerland: OpenStreetMap Suíça
+    openstreetmapsyria: OpenStreetMap Síria
     openstreetmaptaiwan: OpenStreetMap Taiwan
     openstreetmaptanzania: OpenStreetMap Tanzânia
     openstreetmapthailand: OpenStreetMap Tailândia
@@ -200,6 +204,7 @@ pt_BR:
     openstreetmapzimbabwe: OpenStreetMap Zimbábue
     osmaschaffenburgandumgebung: OSM Aschaffenburg e Umgebung
     osmcolombia: OSM Colômbia
+    osmdundee: OSM Dundee
     osmewikiemiliaromagna: OSM e Wiki Emilia-Romagna
     osmmainz: OSM Mainz
     osmnelson: OSM Nelson
@@ -207,6 +212,7 @@ pt_BR:
     osmveneto: OSM Veneto
     swissopenstreetmap: OpenStreetMap Suíça
     tadeomappers: TadeoMappers
+    wikimediaandosminsicily: Wikimedia e OSM na Sicília
     youthmappersasu: YouthMappersASU
     youthmappersufrj: YouthMappers UFRJ
   _defaults:
@@ -301,6 +307,10 @@ pt_BR:
       url: "https://x.com/{account}"
     url:
       name: "{community}"
+    whatsapp:
+      name: " WhatsApp{community}"
+      description: Junta-te ao WhatsApp da nossa comunidade
+      url: "https://chat.whatsapp.com/{account}"
     wiki:
       name: "WikiProject {community}"
       url: "https://wiki.openstreetmap.org/wiki/{account}"
@@ -341,9 +351,13 @@ pt_BR:
     extendedDescription: "Se você quiser ajudar a melhorar e aumentar a comunidade de mapeamento na Bélgica, para deixar ainda mais pessoas loucas por mapeamento, o OpenStreetMap Bélgica é o lugar certo para você!"
   be-discourse:
     description: Um fórum para falar sobre o OpenStreetMap na Bélgica
+  be-github:
+    description: "Conta no GitHub {community}"
   be-matrix:
     description: Todos os mapeadores são bem-vindos!
     extendedDescription: "Principal sala de chat da comunidade belga OSM. Não hesite em fazer perguntas de iniciantes aqui!"
+  be-newsletter:
+    description: Boletim informativo da comunidade belga
   bg-wiki:
     description: Página wikiproject para a Bulgária
   bi-vc-cvl-meetup:
@@ -363,6 +377,8 @@ pt_BR:
     extendedDescription: "Esta é a descrição oficial do capítulo Youth Mappers da Universidade de Cape Coast, no Gana. adoramos mapas, os dados abertos e ajudar os mais vulneráveis."
   castilla-y-leon-wiki:
     description: "Tudo o que você precisa de saber sobre mapeamento em Castela e Leão: {url}"
+  cat-chapter:
+    description: A Seção Local oficial dos Países Catalanos.
   cat-github:
     description: Projetos da comunidade OpenStreetMap dos Países Catalães no GitHub
   cat-matrix:
@@ -521,6 +537,8 @@ pt_BR:
     extendedDescription: "Junte-se à comunidade para aprender mais sobre o OpenStreetMap, fazer perguntas ou participar de nossas reuniões. Todos são bem-vindos!"
   dk-discourse:
     description: Um fórum de discussão sobre o OpenStreetMap na Dinamarca
+  dundee-signal:
+    description: Cartógrafos na cidade de Dundee e arredores
   ee-wiki:
     description: Informações relativas à atividade cartográfica específica da Estónia.
   fr-35-wiki:
@@ -605,6 +623,8 @@ pt_BR:
     description: Um fórum para discutir sobre o OpenStreetMap na Itália
   it-emilia-romagna-telegram:
     description: "Todos são bem-vindos! Você pode entrar no chat por meio deste link: {url}"
+  it-marche-telegram:
+    description: "Grupo para editores da região de Marche. Você pode acessar o chat por meio deste link: {url}"
   it-veneto-telegram:
     description: "Grupo para editores da região do Vêneto. Você pode entrar no chat usando este link: {url}"
   ivides_website:
@@ -665,6 +685,7 @@ pt_BR:
     description: Mapeamento Colaborativo / Conta no Twitter Geoinquietos Saragoça
   MapLYH:
     name: MapLYH
+    description: "Entusiastas do OpenStreetMap em Lynchburg, Virgínia e arredores"
   mappa-mercia-group:
     name: Grupo local Mappa Mercia
     description: Uma casa para os entusiastas do OpenStreetMap nas Midlands
@@ -742,6 +763,9 @@ pt_BR:
     extendedDescription: "Um grupo faz reuniões desde Março de 2011, inicialmente em Nottingham, e, recentemente em Derby, de vez em quando em outro lugar em Midlands Orientais. Estes são grupos sociais, mas tem um lugar excelente para vir e perguntar questões específicas sobre OSM, na área ou algum lugar em geral. Nos meses de verão nós usualmente damos uma luz para mapeamento em uma hora nas proximidades do nosso ponto de encontro. O grupo como um todo tem um interesse especial em direitos de mapeamento público da via e de vez em quando tem reuniões de mapeamento para essa proposta."
   np-facebook:
     extendedDescription: "A fazer mapas no Nepal? Tem perguntas, quer ligar-se à comunidade aqui? Junte-se a nós em {url}. Todos são bem-vindos!"
+  Open-Source-San-Jose-Bluesky:
+    description: Siga o Open Source San José no Bluesky.
+    extendedDescription: A Open Source San José é uma organização local sem fins lucrativos que liga programadores e designers voluntários às necessidades da comunidade através da tecnologia cívica. A OSSJ patrocina as Noites de Mapas quinzenais da comunidade local de mapeamento voluntário de South Bay.
   Open-Source-San-Jose-Discord:
     name: Discord Open Source San José
     description: "Entre em contato com outros mapeadores no Discord! Após se inscrever, entre no canal #\U0001F5FAopenstreetmap."
@@ -907,6 +931,10 @@ pt_BR:
     name: Movimento de Hardware e Software Livres - Lista de discussão
     description: Lista de discussão do FSHM Puducherry para discutir o mapeamento em Puducherry e outras coisas.
     extendedDescription: "O FSHM organiza eventos relacionados a software/hardware livres, tecnologia, ativismo e OpenStreetMap."
+  OSM-Puducherry-Signal:
+    name: OSM Puducherry - Signal
+    description: Um grupo criado sob FSHMPY focado em melhorar os dados OpenStreetMap.
+    extendedDescription: Os membros da comunidade FSHM compartilham suas atualizações e experiências com o mapeamento no OSM por meio do grupo do Signal.
   osm-punjab-matrix:
     description: Mapeamos Punjab juntos. Junte-se ao nosso grupo Matrix
     extendedDescription: "Sala de conversação não oficial para o OSM Punjab, também ligada ao grupo OSM Punjab do Telegram"
@@ -922,6 +950,12 @@ pt_BR:
   osm-sheffield-matrix:
     name: OSM Sheffield Matrix
     description: Mapeadores de qualquer nível de experiência interessados em mapear Sheffield. Também serão organizados encontros locais por meio deste grupo.
+  osm-syria-github:
+    description: "Venha programar conosco! {url}"
+  osm-syria-website:
+    description: "O site oficial da comunidade OpenStreetMap da Síria. Descubra projetos de mapeamento, atividades da comunidade e formas de contribuir."
+  osm-syria-wiki:
+    description: A página da Wiki do OpenStreetMap sobre a Síria.
   OSM-Tampa-Bay:
     name: OpenStreetMap Tampa Bay
     description: Mapeadores e usuários do OpenStreetMap em Tampa Bay
@@ -959,6 +993,10 @@ pt_BR:
     extendedDescription: "A OSMF apoia o projeto OpenStreetMap fazendo angariação de fundos, mantendo os servidores que suportam o OSM, organizando a conferência anual State of the Map e coordenando os voluntários que mantêm o OSM a funcionar. Podes mostrar o teu apoio e ter uma voz no rumo do OpenStreetMap participando enquanto membro OSMF aqui: {signupUrl}"
   OSMFR-Mastodon:
     name: "Conta do Mastodon da OpenStreetMap França"
+  osmmalaga-zulip:
+    name: OSM Málaga
+    description: Grupo local do OpenStreetMap em Málaga
+    extendedDescription: "Espaço de trabalho do grupo local do OpenStreetMap em Málaga, dedicado à coordenação do mapeamento colaborativo no município."
   ph-facebook-group:
     name: "Grupo Facebook {community}"
   PHXGeo-meetup:
@@ -990,6 +1028,8 @@ pt_BR:
     description: "Página wiki {community}"
   si-wiki:
     description: "Página wiki {community}"
+  sicilia-telegram:
+    description: "Todos são bem-vindos! Você pode participar usando este link: {url}"
   sk-freemap:
     description: Sítio web do mapa OpenStreetMap com ferramentas na Eslováquia e regiões circundantes
   sosm:
@@ -1036,6 +1076,12 @@ pt_BR:
     extendedDescription: "Junta-te a #{account} em irc.freenode.org"
   vn-wiki:
     description: "Página wiki {community}"
+  wales:
+    description: Ajudamos a melhorar o OpenStreetMap no País de Gales.
+  Wikimedia-Bay-Area:
+    name: Wikimedia Bay Area
+    description: Conheça outros entusiastas da cultura livre em um WikiSalon ou Wiki Café
+    extendedDescription: "O grupo local de usuários da Wikimedia reúne entusiastas da cultura livre da Wikipédia, do Wikidata, do Wikimedia Commons e do OpenStreetMap em encontros regulares em São Francisco e em outras partes da Área da Baía."
   YerCizenler-TR:
     name: Yer Çizenler
     description: Associação Yer Çizenler Mapeamento para todos

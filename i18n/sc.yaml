@@ -6,6 +6,7 @@ sc:
     mapeadoresivides: Mapeadores IVIDES
     mappingbotswana: Mapping Botswana
     maptimebogota: MaptimeBogota
+    mapwyrcymru: Mapwyr Cymru
     opensourcesanjose: Open Source San José
     openstreetmap: OpenStreetMap
     openstreetmapaachen: OpenStreetMap Aachen
@@ -126,6 +127,7 @@ sc:
     openstreetmapmalaysia: OpenStreetMap Malèsia
     openstreetmapmali: OpenStreetMap Mali
     openstreetmapmalta: OpenStreetMap Malta
+    openstreetmapmarche: OpenStreetMap Marcas
     openstreetmapmauritania: OpenStreetMap Mauritània
     openstreetmapmecklenburgvorpommern: OpenStreetMap Mecklenburg-Vorpommern
     openstreetmapmexico: OpenStreetMap Mèssicu
@@ -135,7 +137,7 @@ sc:
     openstreetmapmontenegro: OpenStreetMap Montenegru
     openstreetmapmontrouge: OpenStreetMap Montrouge
     openstreetmapmorocco: OpenStreetMap Marrocu
-    openstreetmapmunchen: OpenStreetMap München
+    openstreetmapmunchen: OpenStreetMap Mònacu de Baviera
     openstreetmapmyanmar: OpenStreetMap Myanmar
     openstreetmapnepal: OpenStreetMap Nepal
     openstreetmapnetherlands: OpenStreetMap Paisos Bassos
@@ -178,6 +180,7 @@ sc:
     openstreetmapsudan: OpenStreetMap Sudan
     openstreetmapsweden: OpenStreetMap Isvètzia
     openstreetmapswitzerland: OpenStreetMap Isvìtzera
+    openstreetmapsyria: OpenStreetMap Sìria
     openstreetmaptaiwan: OpenStreetMap Taiwan
     openstreetmaptanzania: OpenStreetMap Tanzània
     openstreetmapthailand: OpenStreetMap Tailàndia
@@ -201,6 +204,7 @@ sc:
     openstreetmapzimbabwe: OpenStreetMap Zimbabwe
     osmaschaffenburgandumgebung: OSM Aschaffenburg e logos a fùrriu
     osmcolombia: OSM Colòmbia
+    osmdundee: OSM Dundee
     osmewikiemiliaromagna: OSM e Wiki Emìlia-Romagna
     osmmainz: OSM Mainz
     osmnelson: OSM Nelson
@@ -347,9 +351,13 @@ sc:
     extendedDescription: "Si cheres agiudare a megiorare e a fàghere crèschere sa comunidade de sos mapadores in Bèlgiu, pro fàghere apassionare a sas mapas galu prus gente, OpenStreetMap Bèlgiu est su logu giustu pro tene!"
   be-discourse:
     description: Unu forum pro chistionare de OpenStreetMap in Bèlgiu
+  be-github:
+    description: "Contu de GitHub de {community}"
   be-matrix:
     description: Totu sos mapadores sunt bene bènnidos!
     extendedDescription: "Sa tzarrada printzipale de sa comunidade belga de OSM. Non timas a fàghere preguntas de printzipiante inoghe!"
+  be-newsletter:
+    description: Bolletinu de onni tres meses de sa comunidade belga
   bg-wiki:
     description: Pàgina de su progetu wiki pro sa Bulgaria
   bi-vc-cvl-meetup:
@@ -751,6 +759,7 @@ sc:
     extendedDescription: "Faghes mapas in Nepal? Tenes preguntas o cheres èssere in cuntatu cun sa comunidade de inoghe? Auni·ti a nois in {url}. Totus sunt bene bènnidos!"
   Open-Source-San-Jose-Bluesky:
     description: Sighi Open Source San José in Bluesky.
+    extendedDescription: Open Source San José est un'organizatzione locale chene fines de lucru chi collegat programmadores e progetistas voluntàrios cun sos bisòngios de sa comunidade, gràtzias a sa tecnologia tzìvica. S'OSSJ patrotzinat sas South Bay Map Nights, sos addòbios de cada duas chidas de sa comunidade locale de mapadores voluntàrios.
   Open-Source-San-Jose-Discord:
     name: Discord de Open Source San José
     description: "Pone·ti in cuntatu cun àteros mapadores in Discord! A pustis de sa registratzione, intra in su canale #\U0001F5FAopenstreetmap."
@@ -1051,6 +1060,12 @@ sc:
     extendedDescription: "Intra in #{account} in irc.freenode.org"
   vn-wiki:
     description: "Pàgina wiki de {community}"
+  wales:
+    description: Agiudamus a megiorare OpenStreetMap in Galles.
+  Wikimedia-Bay-Area:
+    name: Wikimedia Bay Area
+    description: Connosche àteros apassionados de cultura lìbera in unu WikiSalon o in unu Wiki Café
+    extendedDescription: "Su grupu locale de utentes de Wikimedia aunit sos apassionados de cultura lìbera de Wikipedia, Wikidata, Wikimedia Commons e OpenStreetMap cun addòbios regulares in San Francisco e in àteros logos de sa Bay Area."
   YerCizenler-TR:
     name: Yer Çizenler
     description: Assòtziu Yer Çizenler - Mapas pro totus
@@ -1227,7 +1242,7 @@ sc:
   ym-Makerere-University:
     name: Geo YouthMappers
     description: Setzione de YouthMappers in sa Makerere University
-    extendedDescription: "Geo YouthMappers est una setzione de cartografia de sa Makerere University chi cheret aplicare sa cuntzetzione ispatziale a su mundu reale. Amus collaboradu cun OSM in vàrios eventos de cartografia. S'obietivu printzipale nostru est de semplificare sos datos e de los pònnere luego a disponimentu, prus che totu pro sa preparatzione a sos disastros. «Faghimus sa mapa de su mundu e cambiamus sas vidas.»"
+    extendedDescription: "Geo YouthMappers est una setzione de cartografia de sa Makerere University chi cheret aplicare sa cuntzetzione ispatziale a su mundu reale. Amus collaboradu cun OSM in vàrios eventos de cartografia. S'obietivu printzipale nostru est de semplificare sos datos e de los pònnere luego a disponimentu, prus che totu pro s'ammàniu a sos disastros. «Faghimus sa mapa de su mundu e cambiamus sas vidas.»"
   ym-Mbarara-University-of-Science-and-Technology:
     name: MUST Street Mappers
     description: Setzione de YouthMappers in sa Mbarara University of Science and Technology
@@ -1270,7 +1285,7 @@ sc:
   ym-Open-University-of-Tanzania:
     name: Youth Mappers at Open University of Tanzania
     description: Setzione de YouthMappers in s'Open University of Tanzania
-    extendedDescription: "Youth Mappers at Open University of Tanzania\n\nEst istadu fundadu dae membros e istudiantes de s'Open University of Tanzania de su Dipartimentu de geografia chi cherent prus che totu megiorare sa carrera issoro e agiudare sa comunidade de sos giòvanos cun progetos fatos impare e in collaboratzione cun grupos locales comente su Mikoko Scout Group (www.msg.or.tz), e incumintzare collaboratziones cun collègios e universidades internatzionales pro programmas de iscàmbiu in su campu de sos istùdios de geografia, comente unos cantos programmas preparados dae su Mikoko Scout Group chi ant a collegare s'universidade locale cun àteras universidades cun sos matessi interessos cun s'International Nature & Environmental Youth Camp 2019 (www.campsite.msg.or.tz/nature.html)\n\nSa setzione nostra at a èssere reconnota luego comente programma de una rete de giòvanos chi at a dare a sos istudiantes s'oportunidade de istudiare e de fàghere chircas a livellu locale."
+    extendedDescription: "Youth Mappers at Open University of Tanzania\n\nEst istadu fundadu dae membros e istudiantes de s'Open University of Tanzania de su Dipartimentu de geografia chi cherent prus che totu megiorare sa carrera issoro e agiudare sa comunidade de sos giòvanos cun progetos fatos impare e in collaboratzione cun grupos locales comente su Mikoko Scout Group (www.msg.or.tz), e incumintzare collaboratziones cun collègios e universidades internatzionales pro programmas de iscàmbiu in su campu de sos istùdios de geografia, comente unos cantos programmas ammaniados dae su Mikoko Scout Group chi ant a collegare s'universidade locale cun àteras universidades cun sos matessi interessos cun s'International Nature & Environmental Youth Camp 2019 (www.campsite.msg.or.tz/nature.html)\n\nSa setzione nostra at a èssere reconnota luego comente programma de una rete de giòvanos chi at a dare a sos istudiantes s'oportunidade de istudiare e de fàghere chircas a livellu locale."
   ym-Oregon-State-University:
     name: YouthMappers at Oregon State University
     description: Setzione de YouthMappers in s'Oregon State University

@@ -6,6 +6,7 @@ et:
     mapeadoresivides: Mapeadores IVIDES
     mappingbotswana: Mapping Botswanas
     maptimebogota: MaptimeBogota
+    mapwyrcymru: Mapwyr Cymru (Kõmri kaardistajad)
     opensourcesanjose: Open Source San José
     openstreetmap: OpenStreetMap
     openstreetmapaachen: OpenStreetMap Aachen
@@ -126,6 +127,7 @@ et:
     openstreetmapmalaysia: OpenStreetMap Malaisia
     openstreetmapmali: OpenStreetMap Mali
     openstreetmapmalta: OpenStreetMap Malta
+    openstreetmapmarche: OpenStreetMap Marche
     openstreetmapmauritania: OpenStreetMap Mauritaania
     openstreetmapmecklenburgvorpommern: OpenStreetMap Mecklenburg-Vorpommern
     openstreetmapmexico: OpenStreetMap Mehhiko
@@ -178,6 +180,7 @@ et:
     openstreetmapsudan: OpenStreetMap Sudaan
     openstreetmapsweden: OpenStreetMap Rootsi
     openstreetmapswitzerland: OpenStreetMap Šveits
+    openstreetmapsyria: OpenStreetMap Süürias
     openstreetmaptaiwan: OpenStreetMap Taiwan
     openstreetmaptanzania: OpenStreetMap Tansaania
     openstreetmapthailand: OpenStreetMap Tai
@@ -201,6 +204,7 @@ et:
     openstreetmapzimbabwe: OpenStreetMap Zimbabwe
     osmaschaffenburgandumgebung: OSM Aschaffenburg ja Umgebung
     osmcolombia: OSM Colombia
+    osmdundee: OSM Dundee
     osmewikiemiliaromagna: OSM ja viki Emilia-Romagnas
     osmmainz: OSM Mainz
     osmnelson: OSM Nelson
@@ -347,9 +351,13 @@ et:
     extendedDescription: "Kui soovid aidata kaasa Belgia kaardistamiskogukonna arendamisele ja kasvule ning panna veelgi rohkem inimesi kaardistamisest vaimustuma, siis on Belgia OpenStreetMapi kogukond just sinu jaoks õige koht!"
   be-discourse:
     description: OpenStreetMapi Belgia-teemaline foorum
+  be-github:
+    description: "{community} GitHubis"
   be-matrix:
     description: Kõik kaardistajad on teretulnud!
     extendedDescription: "Belgia OSM-i kogukonna põhiline jututuba. Vastame hea meelega ka kõikide alustavate kaardistajate küsimustele!"
+  be-newsletter:
+    description: Belgia kogukonna uudiskiri
   bg-wiki:
     description: Bulgaaria Vikiprojekti leht
   bi-vc-cvl-meetup:
@@ -367,6 +375,8 @@ et:
     description: "Jälgi meid \U0001D54F-is aadressil {url}"
   castilla-y-leon-wiki:
     description: "Kõik, mida peaksid teadma kaardistamisest Kastiilia ja Leónis: {url}"
+  cat-chapter:
+    description: Kataloonia piirkondade ametlik kohalik seltsing.
   cat-github:
     description: OpenStreetMapi katalaanikeelse kogukonna projektid GitHubis
   cat-matrix:
@@ -510,6 +520,8 @@ et:
     extendedDescription: "Liitu kogukonnaga, et saada rohkem teavet OpenStreetMapi kohta, esitada küsimusi või osaleda meie kohtumistel. Kõik on teretulnud!"
   dk-discourse:
     description: OpenStreetMapi Taani-teemaline foorum
+  dundee-signal:
+    description: Kaardistajad Dundee linnas ja selle ümbruses
   ee-wiki:
     description: Teave kaardistamise kohta Eestis.
   fr-35-wiki:
@@ -573,6 +585,8 @@ et:
     description: OpenStreetMapi Itaalia-teemaline foorum
   it-emilia-romagna-telegram:
     description: "Kõik on teretulnud! Vestlusega saad liituda siin: {url}"
+  it-marche-telegram:
+    description: "Marche'i  piirkonna kaardistajate grupp. Vestlusega saad liituda siit: {url}"
   ivides_website:
     description: "Keskendume jätkusuutlikule arengule, kaardistamisele ja OpenStreetMapi kogukonna toetamisele."
   ko-facebook:
@@ -777,6 +791,12 @@ et:
   OSM-Seattle:
     name: OpenStreetMap Seattle
     description: Kaardistajad ja OpenStreetMapi kasutajad Seattle'i piirkonnas
+  osm-syria-github:
+    description: "Kirjuta koodi koos meiega! {url}"
+  osm-syria-website:
+    description: "OpenStreetMapi Süüria kogukonna ametlik veebisait. Uuri meie kaardistusprojekte, tutvu kogukonna tegemistega ja osalemiste võimalustega."
+  osm-syria-wiki:
+    description: OpenStreetMapi vikileht Süüria kohta.
   OSM-Tampa-Bay:
     name: OpenStreetMap Tampa Bay
     description: Kaardistajad ja OpenStreetMapi kasutajad Tampa Bay piirkonnas
@@ -808,6 +828,10 @@ et:
     extendedDescription: "OSMF toetab OpenStreetMapi projekti, korraldades rahakogumiskampaaniaid, haldades OSM-i töös hoidvaid servereid, korraldades iga-aastast „State of the Map“ konverentsi ning koordineerides vabatahtlike tööd, kes hoiavad OSM-i toimimas. Saad näidata oma toetust ja kaasa rääkida OpenStreetMapi arengusuundades, liitudes siin OSMF-i liikmeks: {signupUrl}"
   OSMFR-Mastodon:
     name: "OpenStreetMap France'i Mastodoni konto"
+  osmmalaga-zulip:
+    name: OSM Málaga
+    description: Kohalik OpenStreetMapi grupp Málagas
+    extendedDescription: "Málaga kohaliku OpenStreetMapi grupi tööruum, mille eesmärk on koordineerida ühist kaardistamist omavalitsuspiirkonnas."
   ph-facebook-group:
     name: "{community} – rühm Facebookis"
   PHXGeo-meetup:
@@ -860,6 +884,8 @@ et:
     description: OpenStreetMapi foorum Ameerika Ühendriikides
   vn-wiki:
     description: "Vikileht: {community}"
+  wales:
+    description: Aitame OpenStreetMapil kasvada ja edeneda Wales'is.
   Wikimedia-Bay-Area:
     name: Wikimedia Bay Area
     description: Kohtu teiste vaba kultuuri huvilistega WikiSalonis või Wiki Cafés

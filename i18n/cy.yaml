@@ -6,6 +6,7 @@ cy:
     mapeadoresivides: Mapeadores IVIDES
     mappingbotswana: Mapping Botswana
     maptimebogota: MaptimeBogota
+    mapwyrcymru: Mapwyr Cymru
     opensourcesanjose: Open Source San José
     openstreetmap: OpenStreetMap
     openstreetmapaachen: OpenStreetMap Aachen
@@ -126,6 +127,7 @@ cy:
     openstreetmapmalaysia: OpenStreetMap Malaysia
     openstreetmapmali: OpenStreetMap Mali
     openstreetmapmalta: OpenStreetMap Malta
+    openstreetmapmarche: OpenStreetMap Marche
     openstreetmapmauritania: OpenStreetMap Mauritania
     openstreetmapmecklenburgvorpommern: OpenStreetMap Mecklenburg-Vorpommern
     openstreetmapmexico: OpenStreetMap Mecsico
@@ -178,6 +180,7 @@ cy:
     openstreetmapsudan: OpenStreetMap Sudan
     openstreetmapsweden: OpenStreetMap Sweden
     openstreetmapswitzerland: OpenStreetMap Swistir
+    openstreetmapsyria: OpenStreetMap Syria
     openstreetmaptaiwan: OpenStreetMap Taiwan
     openstreetmaptanzania: OpenStreetMap Tanzania
     openstreetmapthailand: OpenStreetMap Thailand
@@ -201,6 +204,7 @@ cy:
     openstreetmapzimbabwe: OpenStreetMap Zimbabwe
     osmaschaffenburgandumgebung: OSM Aschaffenburg & Umgebung
     osmcolombia: OSM Colombia
+    osmdundee: OSM Dundee
     osmewikiemiliaromagna: OSM a Wici Emilia-Romagna
     osmmainz: OSM Mainz
     osmnelson: OSM Nelson
@@ -305,6 +309,7 @@ cy:
       name: "{community}"
     whatsapp:
       name: " WhatsApp {community}"
+      description: Ymunwch â'n sgwrs grŵp ar WhatsApp
       url: "https://chat.whatsapp.com/{account}"
     wiki:
       name: "WiciBrosiect {community}"
@@ -343,10 +348,17 @@ cy:
     description: Rydym yn tyfu a gwella OpenStreetMap yng Ngwlad Belg.
   be-discourse:
     description: Fforwm i drafod OpenStreetMap yng Ngwlad Belg
+  be-github:
+    description: "Cyfrif Github {community}"
   be-matrix:
     description: Croeso i bob mapiwr!
+    extendedDescription: "Prif ystafell sgwrs y gymuned OpenStreetMap yng Ngwlad Belg. Croeso i chi ofyn cwestiynau syml yma!"
+  be-newsletter:
+    description: Cylchlythyr y gymuned Gwlad Belg
   bg-wiki:
     description: Tudalen WiciBrosiect am Fwlgaria
+  bi-vc-cvl-meetup:
+    extendedDescription: "Yn cwrdd ers mis Chwefror 2018, fel arfer yn Biella neu yn Ivrea."
   bo-facebook-group:
     name: "Grŵp Facebook {community}"
   bo-matrix:
@@ -356,6 +368,8 @@ cy:
   cape-coast-youthmappers:
     name: YouthMappers University of Cape Coast
     description: "Dilynwch ni ar X: {url}"
+  cat-chapter:
+    description: Y Siapter Lleol swyddogol ar gyfer y Gwledydd Catalan.
   cat-twitch:
     name: "Sianel Twitch {community}"
     description: "Golygu OSM, HOTosm, OpenData a GIS yn fyw"
@@ -397,7 +411,10 @@ cy:
     name: "Cymuned {community} ar Twitter"
     description: Cyhoeddiadau ar weithgareddau'r gymuned neu wybodaeth
   co-whatsapp:
+    name: "Newyddion gan gymuned {community}ar WhatsApp "
     description: Cyhoeddiadau ar weithgareddau'r gymuned neu wybodaeth
+  co-wiki:
+    description: Dogfennaeth at bopeth sy'n ymwneud ag OpenStreetMap yng Ngholombia
   co-youtube:
     name: "Fideos o {community} ar YouTube"
   de-aachen-wiki:
@@ -426,6 +443,8 @@ cy:
     name: XMPP OpenStreetMap Hamburg
   de-karlsruhe-mailinglist:
     name: Rhestr Bost Karlsruhe
+  de-karlsruhe-meetup:
+    description: Mapwyr a defnyddwyr OpenStreetMap yn ardal Karlsruhe
   de-luneburg-wiki:
     description: "Tudalen Wici {community}"
   de-mainz-mailinglist:
@@ -480,6 +499,8 @@ cy:
     description: "Grŵp Telegram ar gyfer y gymuned OSM Ffrainc: {url}"
   fr-xmpp:
     description: Ymunwch ag osm-fr@chat.jabberfr.org
+  galicia-wiki:
+    description: "Popeth sydd angen i chi ei wybod am fapio yng Ngalicia: {url}"
   Galicia-Xeoinquedos-Twitter:
     name: Xeoinquedos ar X
     description: "Dilynwch ni ar X yn {url}"
@@ -507,6 +528,8 @@ cy:
     description: Gwefan y gymuned OpenStreetMap Hwngari
   hu-wiki:
     description: "Tudalen Wici {community}"
+  humanitarian-osm-tr-slack:
+    name: Slack Humanitarian OpenStreetMap Turkey
   id-facebook-group:
     name: "Grŵp Facebook {community}"
   ireland-chapter:
@@ -517,6 +540,8 @@ cy:
     description: Rydym yn tyfu a gwella OpenStreetMap yn yr Eidal.
   it-discourse:
     description: Fforwm i drafod OpenStreetMap yn yr Eidal
+  it-emilia-romagna-telegram:
+    description: "Croeso i bawb! Gallwch ymuno â'r sgwrs gyda'r ddolen hon: {url}"
   ko-facebook:
     description: Mapwyr a defnyddwyr OpenStreetMap yng Nghorea
   ko-github:
@@ -528,6 +553,8 @@ cy:
     description: Yn hyrwyddo FLOSS ers 2009
   kp-wiki:
     description: "Canllaw Mapio {community}"
+  lu-github:
+    description: Sefydliad GitHub ar gyfer y gymuned OpenStreetMap yn Lwcsembwrg!
   lv-wiki:
     description: WiciBrosiect Latfia
   madrid-uam-ym:
@@ -604,6 +631,8 @@ cy:
     description: Croeso i bob mapiwr!
   no-matrix:
     description: Pont o ystafell sgwrs IRC
+  Open-Source-San-Jose-Bluesky:
+    description: Dilynwch Open Source San José ar Bluesky.
   Open-Source-San-Jose-Discord:
     name: Discord Open Source San José
     description: "Cysylltwch â mapwyr eraill ar Discord! Ar ôl cofrestru, ymunwch â'r sianel #\U0001F5FAopenstreetmap."
@@ -611,6 +640,7 @@ cy:
     description: Dilynwch Open Source San José ar Mastodon.
   Open-Source-San-Jose-Slack:
     name: Slack Open Source San José
+    description: "Croeso i bawb! Cofrestrwch yn {signupUrl}, yna ymunwch â'r sianel #proj-osm."
   OpenCleveland-meetup:
     name: Open Cleveland
     description: Gwella OpenStreetMap yn yr ardal Cleveland
@@ -630,6 +660,8 @@ cy:
     description: Geolibres Civil Association
   OSM-AR-twitter:
     extendedDescription: Newyddion o'r gymuned leol ac OpenStreetMap yn gyffredinol.
+  OSM-AR-wiki:
+    description: Popeth sydd angen i chi ei wybod am fapio yn yr Ariannin.
   osm-bengaluru-wiki:
     description: OpenStreetMap ym Mengaluru
   osm-benin-facebook:
@@ -644,6 +676,7 @@ cy:
     description: "Mapwyr a defnyddwyr OpenStreetMap yn nhalaith Colorado, UDA"
   osm-deep-south-wiki:
     description: "Tudalen Wici {community}"
+    extendedDescription: Cymuned mapio leol yn Ne-ddwyrain yr Unol Daleithiau yw OpenStreetMap Deep South.
   osm-delhi-xmpp:
     name: XMPP OpenStreetMap Delhi
   OSM-Discord:
@@ -670,6 +703,8 @@ cy:
     name: XMPP OpenStreetMap India
   osm-iran-discord:
     extendedDescription: Gweinydd Discord ar gyfer OpenStreetMap Iran. Dewch yn llu!
+  OSM-japan-discord:
+    description: "Gweithle Discord ar gyfer y gymuned OSM Japan: {url}"
   OSM-japan-facebook:
     description: Mapwyr a defnyddwyr OpenStreetMap yn Japan
   OSM-japan-website:
@@ -678,18 +713,24 @@ cy:
     description: Gwella OpenStreetMap yn Kerala
   osm-kerala-github:
     description: "Codio â ni: {url}"
+  osm-kerala-matrix:
+    description: Rydym yn mapio Kerala gyda'n gilydd. Ymunwch â'n grŵp Matrix
   osm-kerala-website:
     description: Rydym yn helpu i dyfu a gwella OpenStreetMap yn Kerala.
   osm-kerala-wiki:
     description: "Eisiau dysgu rhagor am Kerala Mapping? {url}"
   osm-michigan-wiki:
     description: "Tudalen Wici {community}"
+  osm-nelson:
+    description: "Grŵp OpenStreetMap yn Nelson, Seland Newydd."
   osm-ni:
     name: MapaNica.net
   osm-ohio-wiki:
     description: "Tudalen Wici {community}"
   OSM-PL-chapter:
     description: Cartref y gymuned OpenStreetMap Gwlad Pwyl
+  OSM-PL-github:
+    description: Sefydliad GitHub ar gyfer OpenStreetMap Gwlad Pwyl
   OSM-Puducherry-Mailing-List:
     name: Free Software Hardware Movement - Rhestr Bost
   OSM-Puducherry-Signal:
@@ -700,6 +741,10 @@ cy:
   OSM-Seattle:
     name: OpenStreetMap Seattle
     description: Mapwyr a defnyddwyr OpenStreetMap yn ardal Seattle
+  osm-sheffield-matrix:
+    name: Matrix OSM Sheffield
+  osm-syria-github:
+    description: "Dewch i godio gyda ni! {url}"
   OSM-Tampa-Bay:
     name: OpenStreetMap Bae Tampa
   osm-td-facebook:
@@ -719,11 +764,17 @@ cy:
   OSMF:
     name: Sefydliad OpenStreetMap
     description: Mae OSMF yn sefydliad di-elw yn y DU sy'n cefnogi Prosiect OpenStreetMap
+  OSMFR-Mastodon:
+    name: "Compte Mastodon d'OpenStreetMap France"
+  osmmalaga-zulip:
+    name: OSM Málaga
+    description: Grŵp OpenStreetMap Lleol ym Málaga
   ph-facebook-group:
     name: "Grŵp Facebook {community}"
   PHXGeo-meetup:
     name: Meetup PHXGeo
   PHXGeo-twitter:
+    name: PHXGeo ar X
     description: "Dilynwch ni ar X yn {url}"
   rs-discourse:
     description: Fforwm i drafod OpenStreetMap yn Serbia
@@ -739,6 +790,8 @@ cy:
     description: "Tudalen Wici {community}"
   si-wiki:
     description: "Tudalen Wici {community}"
+  sosm:
+    name: Cymdeithas OpenStreetMap Y Swistir
   talk-au:
     description: Lle i fapwyr o Awstralia sgwrsio
   tn-facebook-group:
@@ -770,6 +823,10 @@ cy:
     extendedDescription: "Ymunwch â #{account} ar irc.freenode.org"
   vn-wiki:
     description: "Tudalen Wici {community}"
+  wales:
+    description: Rydym yn helpu i wella OpenStreetMap yng Nghymru.
+  Wikimedia-Bay-Area:
+    name: Wicigyfryngau Bay Area
   YerCizenler-TR:
     name: Yer Çizenler
     description: Yer Çizenler Mapping for Everyone Association
@@ -832,6 +889,7 @@ cy:
     name: YouthMappers yn Eastern University
     description: Siapter YouthMappers yn Eastern University
   ym-Far-Eastern-University-Institute-of-Technology:
+    name: Junior Philippines Computer Society
     description: Siapter YouthMappers yn Far Eastern University -Institute of Technology
   ym-Federal-School-of-Surveys:
     name: OyoMappersTeam (OMT) Oyo
@@ -865,6 +923,8 @@ cy:
     description: Siapter YouthMappers yn Institut Supérieur de Management Kolda
   ym-Institute-of-Crisis-Management-Studies:
     name: YouthMappers Institute of Crisis Management Studies
+  ym-Institute-of-Rural-Development-Planning:
+    name: Siapter Mipango YouthMappers
   ym-Institute-of-Science-and-Veterinary-Medicine:
     name: YouthMappers ISSMV Dalaba
   ym-Istanbul-Technical-University:
@@ -875,12 +935,17 @@ cy:
     name: Association of Geomatics Engineering Students
   ym-Kansas-State-University:
     name: "Gamma Theta Upsilon: Beta Psi Chapter"
+  ym-Kenyatta-University:
+    name: Clwb GIS Prifysgol Kenyatta
+    description: Siapter YouthMappers ym Mhrifysgol Kenyatta
   ym-Khulna-University:
     name: Khulna University YouthMappers
   ym-Kumi-University:
     name: Ever Last YouthMappers
   ym-Makerere-University:
     name: Geo YouthMappers
+  ym-Mbarara-University-of-Science-and-Technology:
+    name: MUST Street Mappers
   ym-Miami-University:
     name: Geography and Planning Society
     description: Siapter YouthMappers ym Mhrifysgol Miami
@@ -900,6 +965,8 @@ cy:
     name: Queen Mary YouthMappers
   ym-Sherubtse-College:
     name: Geographical Society
+  ym-Sokoine-University-of-Agriculture:
+    name: SMCoSE YouthMappers
   ym-St.-Mawaggali-Trades-Training-Institute:
     name: MawaggaliMappers
   ym-Stella-Maris-Polytechnic:

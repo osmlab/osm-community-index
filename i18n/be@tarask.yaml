@@ -3,6 +3,7 @@ be@tarask:
     geolibres: GeoLibres
     maptimebogota: MaptimeBogota
     openstreetmap: OpenStreetMap
+    tadeomappers: TadeoMappers
     youthmappersasu: YouthMappersASU
   _defaults:
     aparat:
@@ -43,8 +44,40 @@ be@tarask:
       url: "https://wiki.openstreetmap.org/wiki/{account}"
     youtube:
       url: "https://www.youtube.com/channel/{account}"
+  am-wiki:
+    description: "{community} Вікі старонка"
+  at-wiki:
+    description: "{community} Вікі старонка"
+  de-aachen-wiki:
+    description: "{community} Вікі старонка"
+  de-berlin-wiki:
+    description: "{community} Вікі старонка"
+  de-bochum-wiki:
+    description: "{community} Вікі старонка"
+  de-bonn-wiki:
+    description: "{community} Вікі старонка"
+  de-bremen-wiki:
+    description: "{community} Вікі старонка"
+  de-cologne-wiki:
+    description: "{community} Вікі старонка"
+  de-dresden-wiki:
+    description: "{community} Вікі старонка"
+  de-dusseldorf-wiki:
+    description: "{community} Вікі старонка"
+  de-luneburg-wiki:
+    description: "{community} Вікі старонка"
+  de-munchen-wiki:
+    description: "{community} Вікі старонка"
+  fr-35-wiki:
+    description: "{community} Вікі старонка"
+  fr-38-wiki:
+    description: "{community} Вікі старонка"
+  fr-montrouge-wiki:
+    description: "{community} Вікі старонка"
   GeoPhilly:
     name: ҐеаФілі
+  hu-wiki:
+    description: "{community} Вікі старонка"
   MapLYH:
     name: MapLYH
   MapRVA:
@@ -73,8 +106,24 @@ be@tarask:
     name: Адкрыты Кліўлэнд
   OSM-AR-geolibres:
     name: GeoLibres
+  osm-deep-south-wiki:
+    description: "{community} Вікі старонка"
+  osm-michigan-wiki:
+    description: "{community} Вікі старонка"
   osm-ni:
     name: MapaNica.net
+  osm-ohio-wiki:
+    description: "{community} Вікі старонка"
+  sg-wiki:
+    description: "{community} Вікі старонка"
+  si-ljubljana-wiki:
+    description: "{community} Вікі старонка"
+  si-wiki:
+    description: "{community} Вікі старонка"
+  uk-london-wiki:
+    description: "{community} Вікі старонка"
+  vn-wiki:
+    description: "{community} Вікі старонка"
   ym-Abia-State-University:
     name: AbsuMappersTeam
   ym-African-Methodist-Episcopal-University:

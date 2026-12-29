@@ -87,6 +87,7 @@ ko:
     openstreetmapguinea: 오픈스트리트맵 기니
     openstreetmaphaiti: 오픈스트리트맵 아이티
     openstreetmaphamburg: 오픈스트리트맵 함부르크
+    openstreetmaphonduras: 오픈스트리트맵 온두라스
     openstreetmaphongkong: 오픈스트리트맵 홍콩
     openstreetmaphungary: 오픈스트리트맵 헝가리
     openstreetmapiceland: 오픈스트리트맵 아이슬란드
@@ -125,6 +126,7 @@ ko:
     openstreetmapmalaysia: 오픈스트리트맵 말레이시아
     openstreetmapmali: 오픈스트리트맵 말리
     openstreetmapmalta: 오픈스트리트맵 몰타
+    openstreetmapmarche: 오픈스트리트맵 마르케
     openstreetmapmauritania: 오픈스트리트맵 모리타니
     openstreetmapmecklenburgvorpommern: 오픈스트리트맵 메클렌부르크포어포메른
     openstreetmapmexico: 오픈스트리트맵 멕시코
@@ -159,6 +161,7 @@ ko:
     openstreetmaprdc: 오픈스트리트맵 콩고민주공화국
     openstreetmaprennes: 오픈스트리트맵 렌
     openstreetmapreunion: 오픈스트리트맵 레위니옹
+    openstreetmaprheinneckar: 오픈스트리트맵 라인-네카어
     openstreetmapriograndedosul: 오픈스트리트맵 히우그란지두술
     openstreetmapromania: 오픈스트리트맵 루마니아
     openstreetmaprussia: 오픈스트리트맵 러시아
@@ -176,6 +179,7 @@ ko:
     openstreetmapsudan: 오픈스트리트맵 수단
     openstreetmapsweden: 오픈스트리트맵 스웨덴
     openstreetmapswitzerland: 오픈스트리트맵 스위스
+    openstreetmapsyria: 오픈스트리트맵 시리아
     openstreetmaptaiwan: 오픈스트리트맵 대만
     openstreetmaptanzania: 오픈스트리트맵 탄자니아
     openstreetmapthailand: 오픈스트리트맵 태국
@@ -197,9 +201,15 @@ ko:
     openstreetmapwesternsahara: 오픈스트리트맵 서사하라
     openstreetmapzambia: 오픈스트리트맵 잠비아
     openstreetmapzimbabwe: 오픈스트리트맵 짐바브웨
+    osmaschaffenburgandumgebung: 오픈스트리트맵 아샤펜부르크
     osmcolombia: OSM 콜롬비아
+    osmdundee: 오픈스트리트맵 던디
     osmewikiemiliaromagna: OMS과 위키 에밀리아로마냐
     osmmainz: OSM 마인츠
+    osmnelson: 오픈스트리트맵 넬슨
+    osmsheffield: 오픈스트리트맵 셰필드
+    osmveneto: 오픈스트리트맵 베네토
+    swissopenstreetmap: 스위스 오픈스트리트맵
   _defaults:
     aparat:
       name: "{community}의 아파라트"
@@ -289,8 +299,11 @@ ko:
     twitter:
       name: "{community}의 X 채널"
       description: 저희 X 채널을 팔로우하세요
+      url: "https://x.com/{account}"
     url:
       name: "{community}"
+    whatsapp:
+      name: "{community} 왓츠앱"
     wiki:
       name: "{community} 위키프로젝트"
       url: "https://wiki.openstreetmap.org/wiki/{account}"

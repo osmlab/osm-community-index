@@ -6,6 +6,7 @@ th:
     mapeadoresivides: Mapeadores IVIDES
     mappingbotswana: Mapping Botswana
     maptimebogota: MaptimeBogota
+    mapwyrcymru: Mapwyr Cymru
     opensourcesanjose: Open Source ซานโฮเซ
     openstreetmap: OpenStreetMap
     openstreetmapaachen: OpenStreetMap อาเคิน
@@ -126,6 +127,7 @@ th:
     openstreetmapmalaysia: OpenStreetMap มาเลเซีย
     openstreetmapmali: OpenStreetMap มาลี
     openstreetmapmalta: OpenStreetMap มอลตา
+    openstreetmapmarche: OpenStreetMap มาร์เค
     openstreetmapmauritania: OpenStreetMap มอริเตเนีย
     openstreetmapmecklenburgvorpommern: OpenStreetMap เมคเลินบวร์ค-พอวอมเมิร์น
     openstreetmapmexico: OpenStreetMap เม็กซิโก
@@ -178,6 +180,7 @@ th:
     openstreetmapsudan: OpenStreetMap ซูดาน
     openstreetmapsweden: OpenStreetMap สวีเดน
     openstreetmapswitzerland: OpenStreetMap สวิตเซอร์แลนด์
+    openstreetmapsyria: OpenStreetMap ซีเรีย
     openstreetmaptaiwan: OpenStreetMap ไต้หวัน
     openstreetmaptanzania: OpenStreetMap แทนซาเนีย
     openstreetmapthailand: OpenStreetMap ไทย
@@ -201,6 +204,7 @@ th:
     openstreetmapzimbabwe: OpenStreetMap ซิมบับเว
     osmaschaffenburgandumgebung: OSM  อชัฟเฟินบวร์ค และบริเวณรอบเคียง
     osmcolombia: OSM โคลอมเบีย
+    osmdundee: OSM ดันดี
     osmewikiemiliaromagna: OSM และวิกิ เอมีเลีย-โรมัญญา
     osmmainz: OSM ไมนทซ์
     osmnelson: OSM เนลสัน
@@ -347,9 +351,13 @@ th:
     extendedDescription: "หากคุณต้องการช่วยปรับปรุงและขยายชุมชนการทำแผนที่ในเบลเยียม เพื่อทำให้ผู้คนคลั่งไคล้การทำแผนที่มากยิ่งขึ้น OpenStreetMap เบลเยียม นั้นเป็นสถานที่ที่เหมาะสำหรับคุณ!"
   be-discourse:
     description: ฟอรัมเพื่อการหารือเกี่ยวกับ OpenStreetMap ในเบลเยียม
+  be-github:
+    description: "บัญชี GitHub ของ {community} "
   be-matrix:
     description: เราต้อนรับนักทำแผนที่ทุกคน!
     extendedDescription: "ห้องสนทนาหลักของชุมชน Belgian OSM อย่าลังเลที่จะถามคำถามสำหรับผู้เริ่มต้นที่นี่!"
+  be-newsletter:
+    description: จดหมายข่าวของชุมชนเบลเยียม
   bg-wiki:
     description: หน้า Wikiproject สำหรับบัลแกเรีย
   bi-vc-cvl-meetup:
@@ -369,6 +377,8 @@ th:
     extendedDescription: "นี่คือ handle อย่างเป็นทางการสำหรับ Youth Mappers chapter ของมหาวิทยาลัย Cape Coast ประเทศกานา เราชอบแผนที่ เปิดเผยข้อมูล และช่วยเหลือผู้ที่ต้องการ"
   castilla-y-leon-wiki:
     description: "ทุกสิ่งที่คุณต้องรู้เกี่ยวกับการทำแผนที่ในแคว้นคาสตีลและเลออน: {url}"
+  cat-chapter:
+    description: สาขาท้องถิ่นอย่างเป็นทางการของกลุ่มประเทศกาตาลา
   cat-github:
     description: โครงการจากชุมชน OpenStreetMap แคว้นกาตาลุญญาบน GitHub
   cat-matrix:
@@ -527,6 +537,8 @@ th:
     extendedDescription: "เข้าร่วมชุมชนเพื่อเรียนรู้เพิ่มเติมเกี่ยวกับ OpenStreetMap ถามคำถามหรือเข้าร่วมการประชุมของเรา เราต้อนรับทุกคน!"
   dk-discourse:
     description: ฟอรัมสนทนาเกี่ยวกับ OpenStreetMap ในเดนมาร์ก
+  dundee-signal:
+    description: นักทำแผนที่ในนครดันดีและพื้นที่รอบเคียง
   ee-wiki:
     description: ข้อมูลเฉพาะที่เกี่ยวข้องกับกิจกรรมการทำแผนที่เอสโตเนีย
   fr-35-wiki:
@@ -611,6 +623,8 @@ th:
     description: ฟอรัมเพื่อการหารือเกี่ยวกับ OpenStreetMap ในอิตาลี
   it-emilia-romagna-telegram:
     description: "ยินดีต้อนรับทุกคน! คุณสามารถเข้าสู่การแชทด้วยลิงก์นี้: {url}"
+  it-marche-telegram:
+    description: "กลุ่มของนักทำแผนที่ในภูมิภาคมาร์เค สามารถเข้าร่วมกลุ่มแชทได้ที่ลิงก์นี้: {url}"
   it-veneto-telegram:
     description: "กลุ่มสําหรับบรรณาธิการในภูมิภาคเวเนโต คุณสามารถเข้าสู่การแชทโดยใช้ลิงก์นี้: {url}"
   ivides_website:
@@ -936,6 +950,12 @@ th:
   osm-sheffield-matrix:
     name: Matrix ของ OSM เชฟฟิลด์
     description: นักทําแผนที่ที่มีทักษะใด ๆ ที่สนใจการทําแผนที่เชฟฟิลด์ การพบปะในท้องถิ่นจะวางแผนผ่านกลุ่มนี้เช่นกัน
+  osm-syria-github:
+    description: "มาร่วมเขียนโค้ดกับเรา! {url}"
+  osm-syria-website:
+    description: "เว็บไซต์ทางการของชุมชน OpenStreetMap ซีเรีย ค้นพบโครงการจัดทำแผนที่ กิจกรรมต่าง ๆ ของชุมชน และช่องทางในการมีส่วนร่วม"
+  osm-syria-wiki:
+    description: หน้าวิกิอย่างเป็นทางการของซีเรีย
   OSM-Tampa-Bay:
     name: OpenStreetMap แทมปาเบย์
     description: นักเขียนทำแผนที่ และผู้ใช้ OpenStreetMap ในพื้นที่แทมปาเบย์
@@ -973,6 +993,10 @@ th:
     extendedDescription: "OSMF สนับสนุนโครงการ OpenStreetMap ด้วยการระดมทุน ดูแลเซิร์ฟเวอร์ที่ขับเคลื่อน OSM จัดงานประชุมประจำปี State of the Map และประสานงานอาสาสมัครที่คอยดูแลให้ OSM ทำงาน คุณสามารถแสดงการสนับสนุนและแสดงความคิดเห็นต่อโครงการ OpenStreetMap ได้โดยเข้าร่วมเป็นสมาชิก OSMF ที่นี่: {signupUrl}"
   OSMFR-Mastodon:
     name: "บัญชี Mastodon ของ OpenStreetMap ฝรั่งเศส"
+  osmmalaga-zulip:
+    name: OSM มาลากา
+    description: กลุ่ม OpenStreetMap ในท้องถิ่นในมาลากา
+    extendedDescription: "พื้นที่ทำงานสำหรับกลุ่ม OpenStreetMap ในมาลากา ซึ่งมุ่งเน้นการประสานงานด้านการทำแผนที่ร่วมกันภายในเขตเทศบาลแห่งนี้"
   ph-facebook-group:
     name: "กลุ่ม Facebook ของ {community}"
   PHXGeo-meetup:
@@ -1052,6 +1076,8 @@ th:
     extendedDescription: "เข้าร่วม #{account} บน irc.freenode.org"
   vn-wiki:
     description: "หน้าวิกิ{community}"
+  wales:
+    description: เราช่วยพัฒนา OpenStreetMap ในเวลส์
   Wikimedia-Bay-Area:
     name: Wikimedia Bay Area
     description: พบปะผู้ที่ชื่นชอบวัฒนธรรมเสรีคนอื่น ๆ ได้ที่กิจกรรม WikiSalon หรือ Wiki Café
