@@ -1,7 +1,3 @@
-import geojsonArea from '@mapbox/geojson-area';
-import geojsonBounds from 'geojson-bounds';
-import geojsonPrecision from 'geojson-precision';
-import geojsonRewind from '@mapbox/geojson-rewind';
 import { Glob, YAML } from 'bun';
 import JSON5 from 'json5';
 import jsonschema, { type Schema } from 'jsonschema';
@@ -13,6 +9,8 @@ import { styleText } from 'node:util';
 import { resolveStrings } from '../lib/resolve_strings.ts';
 import { sortObject } from '../lib/sort_object.ts';
 import { simplify } from '../lib/simplify.ts';
+import { getArea, getCenter } from './measure_geometry.ts';
+import { roundGeometry } from './round_geometry.ts';
 
 import geojsonSchemaJSON from '../schema/geojson.json' with { type: 'json' };
 import featureSchemaJSON from '../schema/feature.json' with { type: 'json' };
@@ -115,7 +113,8 @@ function collectDefaults(): OciDefaults {
  * - unwraps single-feature `FeatureCollection`s (geojson.io produces these),
  * - checks that the result is a single `Feature` with a `Polygon` or
  *   `MultiPolygon` geometry,
- * - enforces polygon winding order and coordinate precision,
+ * - enforces polygon winding order and coordinate precision, and repairs the
+ *   geometry if rounding makes it invalid (see {@link roundGeometry}),
  * - warns when the polygon is small enough that a circular include location
  *   would be a better fit,
  * - assigns the lowercased filename as the feature `id`,
@@ -173,15 +172,22 @@ async function collectFeatures(): Promise<GeoJSON.Feature[]> {
       process.exit(1);
     }
 
-    const geometry = geojsonPrecision(geojsonRewind(parsed.geometry, true), 5);
+    // Round the coordinates, repair the geometry if needed.
+    let geometry: GeoJSON.Polygon | GeoJSON.MultiPolygon;
+    try {
+      geometry = roundGeometry(parsed.geometry);
+    } catch (geometryError: unknown) {
+      const message = geometryError instanceof Error ? geometryError.message : String(geometryError);
+      console.error(styleText('red', `Error - ${message} in:`));
+      console.error(styleText('yellow', '  ' + filepath));
+      process.exit(1);
+    }
 
     // Warn if this feature is so small it would better be represented as a circular area.
-    let area = geojsonArea.geometry(geometry) / 1e6;   // m² to km²
+    let area = getArea(geometry) / 1e6;   // m² to km²
     area = Number(area.toFixed(2));
     if (area < 2000) {
-      const extent = geojsonBounds.extent(geometry);
-      const lon = ((extent[0] + extent[2]) / 2).toFixed(4);
-      const lat = ((extent[1] + extent[3]) / 2).toFixed(4);
+      const [lon, lat] = getCenter(geometry).map(n => n.toFixed(4));
       console.warn('');
       console.warn(styleText('yellow', `Warning for ` + styleText('yellow', filepath) + `:`));
       console.warn(styleText('yellow', `GeoJSON feature for small area (${area} km²).  Consider circular include location instead: [${lon}, ${lat}]`));
