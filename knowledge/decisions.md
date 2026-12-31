@@ -7,11 +7,10 @@
 - `declaration` + `isolatedDeclarations` keep the published API from changing by accident: exported functions need explicit types.
 - `"types": ["bun"]` is required: TypeScript 7 doesn't load `@types/*` automatically, and four scripts use the `Bun` global without importing from `'bun'`.
 - Tests are TypeScript so they're type-checked too. Before November 2026 they were `.js` and `tsc` skipped them.
-- `lib/ambient.d.ts` declares the untyped dependencies (`@mapbox/geojson-area`, `@mapbox/geojson-rewind`, `geojson-bounds`).
 
 ## GeoJSON types are imported, not global (November 2026)
 
-Use `import type * as GeoJSON from 'geojson'`, not the global `GeoJSON` namespace that `@types/geojson` declares. TypeScript 7 doesn't load `@types/*` automatically, so a published `.d.ts` that uses the global fails for consumers with "Cannot find namespace 'GeoJSON'". Our own `.d.ts` files don't use it, but `scripts/build_json.ts` used to rely on it, and it only resolved because `lib/ambient.d.ts` happened to import `geojson`.
+Use `import type * as GeoJSON from 'geojson'`, not the global `GeoJSON` namespace that `@types/geojson` declares. TypeScript 7 doesn't load `@types/*` automatically, so a published `.d.ts` that uses the global fails for consumers with "Cannot find namespace 'GeoJSON'". Our own `.d.ts` files don't use it, but `scripts/build_json.ts` used to rely on it, and it only resolved because `lib/ambient.d.ts` (since removed) happened to import `geojson`.
 
 This reverses the April 2026 convention of using the global with no import.
 
@@ -37,3 +36,9 @@ Held off for now because:
 - It adds a native dependency that has to track the TypeScript version, and oxlint's type-aware support was still a preview when last checked.
 
 Revisit if hidden `any` values creep back in, or once agent-practices adopts it.
+
+## JSTS for geometry work in the build (December 2026)
+
+JSTS does all the build-time geometry work, so we don't need a separate small package for each task. It's a dev dependency only.
+- `scripts/round_geometry.ts` and its tests are copied from name-suggestion-index ([#13553](https://github.com/osmlab/name-suggestion-index/pull/13553)), so make changes in both. Plain rounding can turn a valid polygon into an invalid one, so it repairs the geometry, and fails the build if that would change the area by more than 1%.
+- `scripts/measure_geometry.ts` is only for the "small area" warning. JSTS is planar, so it measures area in an equal-area projection. Results are about 0.2% smaller than `@mapbox/geojson-area` gave, because that uses the equatorial radius instead of the authalic one.
