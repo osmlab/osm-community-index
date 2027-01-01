@@ -18,6 +18,15 @@ _Breaking changes, which may affect downstream projects, are marked with a_ тЪая
 
 [#xxx]: https://github.com/osmlab/osm-community-index/issues/xxx
 -->
+# 7.1.1
+##### 2027-Jan-01
+* Updated dependencies, bump to location-conflation v5.0.0 / country-coder v6.1.0
+  * This slightly changes some shapes in `completeFeatureCollection.json`: circles are more precise, and some borders are refined
+* Developer tooling: use JSTS for the geometry work in the build, and repair features that become invalid when their coordinates are rounded ([#898])
+
+[#898]: https://github.com/osmlab/osm-community-index/issues/898
+
+
 # 7.1.0
 ##### 2026-Dec-29
 * Support new resource type: `viber` ([#863])
