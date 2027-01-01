@@ -20,6 +20,7 @@ zh_TW:
     openstreetmapasti: 開放街圖阿斯蒂
     openstreetmapaustria: 開放街圖奧地利
     openstreetmapbahia: 開放街圖巴伊亞
+    openstreetmapbangkok: 開放街圖曼谷
     openstreetmapbangladesh: 開放街圖孟加拉
     openstreetmapbelarus: 開放街圖白羅斯
     openstreetmapbelgium: 開放街圖比利時
@@ -307,6 +308,9 @@ zh_TW:
       url: "https://x.com/{account}"
     url:
       name: "{community}"
+    viber:
+      name: "{community} Viber"
+      description: 在 Viber 上加入我們的社群聊天
     whatsapp:
       name: "{community} WhatsApp"
       description: 加入我們的 WhatsApp 群組聊天
@@ -363,6 +367,8 @@ zh_TW:
   bi-vc-cvl-meetup:
     description: "比耶拉、韋塞利與Canavese e Valli di Lanzo的本地圖客組織"
     extendedDescription: "從 2018 年 2月開始聚會，通常辦在比耶拉、伊夫雷亞。"
+  BKK-wiki:
+    description: "{community} Wiki 頁面"
   bo-facebook-group:
     name: "{community} 的 Facebook 社團"
   bo-matrix:
@@ -745,6 +751,8 @@ zh_TW:
     extendedDescription: "歡迎加入開放街圖巴西米納斯吉拉斯州的 Discord！我們是一個由熱衷於為巴西米納斯吉拉斯州建立詳細、開放原始碼地圖的圖客所組成的社群。加入我們來協作、分享技巧，並幫助 MG 的地圖成為開放街圖上最好的地圖。無論您是新手或專家，讓我們一起製圖！"
   mm-facebook:
     extendedDescription: "在緬甸畫地圖嗎？有問題，想要與社群互動？來  {url} 加入我們，歡迎所有人。"
+  mm-viber:
+    extendedDescription: 協調地圖繪製活動，並向緬甸的其他圖客尋求協助。
   mn-facebook:
     extendedDescription: "在蒙古畫地圖嗎？有問題，想要與社群互動？來 {url} 加入我們，歡迎所有人。"
   mt-irc:
@@ -876,8 +884,6 @@ zh_TW:
     extendedDescription: 這裡有開放街圖相關的影片資源，主要用波斯文。
   osm-iran-discord:
     extendedDescription: 開放街圖伊朗的 Discord 伺服器，歡迎加入！
-  osm-iran-telegram:
-    extendedDescription: "觀迎加入 Telegram 頻道  {url}，我們伊朗的開放街圖參與者也有超級群組，請到我們的頻道關於部分找到連結。"
   OSM-japan-discord:
     description: "OSM 日本社群的 Discord 工作空間：{url}"
   OSM-japan-facebook:
@@ -1041,6 +1047,8 @@ zh_TW:
     extendedDescription: "在玻利維亞畫地圖嗎？想要問問題，想要與社群連結？請加入 {url}，所有人都歡迎噢！"
   talk-mg:
     description: "馬達加斯加開放街圖貢獻者、社群和使用者分享和討論的園地"
+  th-wiki:
+    description: "{community} Wiki 頁面"
   tn-facebook-group:
     name: "{community} Facebook 社團"
   tw-slack:
@@ -1093,7 +1101,7 @@ zh_TW:
   ym-Abia-State-University:
     name: Absu 圖客小組
     description: 年輕圖客阿比亞州立大學分會
-    extendedDescription: "AbsuMappersTeam 是由地圖愛好者，做用開放街圖、GIS 與其他開源地理空間技術來解決問題的志工團隊組成，目標是採用開放街圖來應對災難。這個組織由專家指導，以及透過賦能平台來指導熱愛 GIS 與畫地圖的人。這是創造地理空間資料、現地探查與畫地圖的志工社群。AbsuMappersTeam 由 Victor N.Sunday (團隊指導者) 與團隊協調者與設施顧問 J.U.Ogbonna 教授共同創辦。AbsuMappersTeam 與 UniiqueMappersTeam-Port Harcourt 有相關，團隊同樣支持運用地理空間科技來永續發展。"
+    extendedDescription: "AbsuMappersTeam 是一支由地圖愛好者組成的志工團隊，運用開放街圖、GIS 及其他開源地理空間技術來解決問題。該團隊專注於運用開放街圖進行災害應變，同時也是專為對 GIS 與製圖懷抱熱忱者所設立的專業指導與賦能平台，更是一個致力於地理空間資料建置、實地資料蒐集與製圖的志工社群。該團隊由 Victor N. Sunday（團隊導師）與 J.U. Ogbonna 教授（團隊協調員暨學術顧問）共同創辦。AbsuMappersTeam 是 UniiqueMappersTeam-Port Harcourt 的附屬團隊。該團隊致力於運用地理空間技術支持永續發展。"
   ym-African-Methodist-Episcopal-University:
     name: AMEU 的年輕圖客分會
     description: 非洲衛理公會主教大學的年輕圖客分會
@@ -1325,6 +1333,9 @@ zh_TW:
     name: 索科因農業大學年輕圖客
     description: 索科因農業大學的年輕圖客分會
     extendedDescription: "主要關注環境科學與管理的學生在地理學系下進行地理研究，而我們也會套用概念與理論展現畫地圖技能，協助、探索與捕捉不同目標下能進行的行動。"
+  ym-Srinakharinwirot-University:
+    name: 曼谷年輕圖客
+    description: 詩納卡寧威洛大學的年輕圖客分會
   ym-St.-Augustine-International-University:
     name: 聖奧古斯丁國際大學年輕圖客
     description: 聖奧古斯丁國際大學的年輕圖客分會

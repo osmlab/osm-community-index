@@ -20,6 +20,7 @@ sv:
     openstreetmapasti: OpenStreetMap Asti
     openstreetmapaustria: OpenStreetMap Österrike
     openstreetmapbahia: OpenStreetMap Bahia
+    openstreetmapbangkok: OpenStreetMap Bangkok
     openstreetmapbangladesh: OpenStreetMap Bangladesh
     openstreetmapbelarus: OpenStreetMap Belarus
     openstreetmapbelgium: OpenStreetMap Belgien
@@ -307,6 +308,9 @@ sv:
       url: "https://x.com/{account}"
     url:
       name: "{community}"
+    viber:
+      name: "{community} på Viber"
+      description: Gå med i vår chatt på Viber
     whatsapp:
       name: "{community} på WhatsApp"
       description: Gå med i vår gemenskapsgrupp på WhatsApp
@@ -363,6 +367,8 @@ sv:
   bi-vc-cvl-meetup:
     description: "Lokal grupp för kartläggare i Biellese, Vercellese, Canavese och Valli di Lanzo"
     extendedDescription: "Möten sedan februari 2018, vanligtvis i Biella eller Ivrea."
+  BKK-wiki:
+    description: "{community}s wikisida"
   bo-facebook-group:
     name: "Facebook-grupp för {community}"
   bo-matrix:
@@ -745,6 +751,8 @@ sv:
     extendedDescription: "Välkommen till OSM Minas Gerais på Discord! Vi är en gemenskap av kartläggare som brinner för att skapa detaljerade kartor med öppna data över Minas Gerais i Brasilien. Kom och samarbeta, dela tips och hjälp oss att göra kartorna över Minas Gerais bäst på OpenStreetMap. Oavsett om du är nybörjare eller proffs kan vi kartlägga tillsammans!"
   mm-facebook:
     extendedDescription: "Kartlägger du i Myanmar? Har du frågor eller vill du få kontakt med den lokala gemenskapen? Anslut via {url}. Alla är välkomna!"
+  mm-viber:
+    extendedDescription: Samordna kartläggningsaktiviteter och be andra kartläggare i Myanmar om hjälp.
   mn-facebook:
     extendedDescription: "Kartlägger du i Mongoliet? Har du frågor eller vill du få kontakt med den lokala gemenskapen? Anslut via {url}. Alla är välkomna!"
   mt-irc:
@@ -876,8 +884,6 @@ sv:
     extendedDescription: En bra källa till videor om allt som rör OpenStreetMap. De flesta är på persiska.
   osm-iran-discord:
     extendedDescription: Välkommen till Discord-servern för OpenStreetMap i Iran. Gå gärna med!
-  osm-iran-telegram:
-    extendedDescription: "Gå gärna med i vår Telegram-kanal via {url}. Vi har också en supergrupp för många OpenStreetMap-användare som är intresserade av Iran. Hitta länken i kanalens beskrivning."
   OSM-japan-discord:
     description: "En Discord-arbetsyta för OpenStreetMap Japan-gemenskapen: {url}"
   OSM-japan-facebook:
@@ -1041,6 +1047,8 @@ sv:
     extendedDescription: "Kartlägger du i Bolivia? Har du frågor eller vill du få kontakt med den lokala gemenskapen? Anslut via {url}. Alla är välkomna!"
   talk-mg:
     description: "Plats där OpenStreetMap-bidragsgivare, gemenskaper och användare på Madagaskar kan dela information och diskutera."
+  th-wiki:
+    description: "{community}s wikisida"
   tn-facebook-group:
     name: "Facebook-grupp för {community}"
   tw-slack:
@@ -1093,7 +1101,7 @@ sv:
   ym-Abia-State-University:
     name: AbsuMappersTeam
     description: YouthMappers-grupp vid Abia State University
-    extendedDescription: "AbsuMappersTeam är ett volontärteam av kartentusiaster som använder OpenStreetMap, GIS och annan geospatial teknik med öppen källkod för att lösa problem. Teamet arbetar särskilt med katastrofberedskap med hjälp av OpenStreetMap. Det erbjuder professionellt mentorskap och en plattform för att stärka personer med intresse för GIS och kartläggning. Det är en gemenskap av volontärer som skapar geodata, samlar in fältdata och kartlägger. Teamet grundades gemensamt av Victor N. Sunday (teamets mentor) och professor J. U. Ogbonna (teamets samordnare och fakultetsrådgivare). AbsuMappersTeam är en partnerorganisation till UniiqueMappersTeam i Port Harcourt. Teamet vill stödja hållbar utveckling med hjälp av geospatial teknik"
+    extendedDescription: "AbsuMappersTeam är ett ideellt team av kartentusiaster som använder OpenStreetMap, GIS och annan öppen geospatial teknik för att lösa problem. Teamet arbetar särskilt med katastrofinsatser genom OpenStreetMap. Det är en plattform för professionell handledning och kompetensutveckling för personer med intresse för GIS och kartläggning. Gemenskapen består av volontärer som skapar geospatiala data, samlar in fältdata och kartlägger. Teamet grundades gemensamt av Victor N. Sunday (teamets handledare) och professor J. U. Ogbonna (teamets samordnare och akademiska rådgivare). AbsuMapperTeam är anslutet till UniiqueMappersTeam-Port Harcourt. Teamet stöder hållbar utveckling med geospatial teknik."
   ym-African-Methodist-Episcopal-University:
     name: YouthMappers-AMEU
     description: YouthMappers-grupp vid African Methodist Episcopal University
@@ -1325,6 +1333,9 @@ sv:
     name: SMCoSE YouthMappers
     description: YouthMappers-grupp vid Sokoine University of Agriculture
     extendedDescription: "Gruppen samlar studenter inom miljövetenskap, miljöförvaltning och geografi vid Institutionen för geografi. Vi använder kartläggningsmetoder som bygger på systemtänkande och systemteori för att undersöka och synliggöra olika samband, perspektiv och gränser inom miljömässig hållbarhet, så att begreppet kan förstås bättre och handlingsplaner kan tas fram."
+  ym-Srinakharinwirot-University:
+    name: YouthMappers i Bangkok
+    description: YouthMappers lokalavdelning vid Srinakharinwirot-universitetet
   ym-St.-Augustine-International-University:
     name: YouthMappers vid St Augustine International University
     description: YouthMappers-grupp vid St. Augustine International University

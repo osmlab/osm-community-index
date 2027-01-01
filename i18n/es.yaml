@@ -20,6 +20,7 @@ es:
     openstreetmapasti: OpenStreetMap Asti
     openstreetmapaustria: OpenStreetMap Austria
     openstreetmapbahia: OpenStreetMap Bahía
+    openstreetmapbangkok: OpenStreetMap Bangkok
     openstreetmapbangladesh: OpenStreetMap Bangladés
     openstreetmapbelarus: OpenStreetMap Bielorrusia
     openstreetmapbelgium: OpenStreetMap Bélgica
@@ -307,6 +308,9 @@ es:
       url: "https://x.com/{account}"
     url:
       name: "{community}"
+    viber:
+      name: "{community} en Viber"
+      description: Únete al chat de nuestra comunidad en Viber
     whatsapp:
       name: "WhatsApp de {community}"
       description: Únete al grupo de WhatsApp de nuestra comunidad
@@ -363,6 +367,8 @@ es:
   bi-vc-cvl-meetup:
     description: "Grupo local de mapeadores en Biellese, Vercellese, Canavese y Valli di Lanzo"
     extendedDescription: "Reuniones desde febrero de 2018, generalmente en Biella o Ivrea."
+  BKK-wiki:
+    description: "Página wiki de {community}"
   bo-facebook-group:
     name: "Grupo de Facebook de {community}"
   bo-matrix:
@@ -745,6 +751,8 @@ es:
     extendedDescription: "¡Bienvenido al Discord de OSM Minas Gerais! Somos una comunidad de mapeadores apasionados por crear mapas detallados y de código abierto para Minas Gerais, Brasil. Únete para colaborar, compartir consejos y ayudar a que los mapas de MG sean los mejores en OpenStreetMap. Ya seas principiante o experto, ¡mapemos juntos!"
   mm-facebook:
     extendedDescription: "¿Mapeas en Myanmar? ¿Tienes preguntas o quieres conectar con la comunidad? Únete en {url}. ¡Todos son bienvenidos!"
+  mm-viber:
+    extendedDescription: Coordina las actividades de mapeo y pide ayuda a otros colaboradores de Myanmar.
   mn-facebook:
     extendedDescription: "¿Mapeas en Mongolia? ¿Tienes preguntas o quieres conectar con la comunidad? Únete en {url}. ¡Todos son bienvenidos!"
   mt-irc:
@@ -876,8 +884,6 @@ es:
     extendedDescription: Un buen recurso de videos sobre cualquier tema relacionado con OpenStreetMap. Principalmente en persa.
   osm-iran-discord:
     extendedDescription: Un servidor de Discord para OpenStreetMap Irán. ¡Siéntete libre de unirte!
-  osm-iran-telegram:
-    extendedDescription: "Te invitamos a unirte a nuestro canal de Telegram en {url}. También tenemos un supergrupo de muchos mapeadores interesados en Irán. Encuentra el enlace en la biografía del canal."
   OSM-japan-discord:
     description: "Un grupo de Discord para la comunidad OSM Japón: {url}"
   OSM-japan-facebook:
@@ -1041,6 +1047,8 @@ es:
     extendedDescription: "¿Mapeas en Bolivia? ¿Tienes preguntas o quieres conectar con la comunidad? Únete en {url}. ¡Todos son bienvenidos!"
   talk-mg:
     description: "Lugar para que los contribuyentes, comunidades y usuarios de OpenStreetMap en Madagascar compartan y debatan."
+  th-wiki:
+    description: "Página wiki de {community}"
   tn-facebook-group:
     name: "Grupo de Facebook de {community}"
   tw-slack:
@@ -1093,7 +1101,7 @@ es:
   ym-Abia-State-University:
     name: AbsuMappersTeam
     description: Capítulo de YouthMappers en la Universidad Estatal de Abia
-    extendedDescription: "AbsuMappersTeam es un equipo voluntario de entusiastas de los mapas que utiliza OpenStreetMap, SIG y otras tecnologías geoespaciales de código abierto para resolver problemas. Está dedicado a la respuesta ante desastres utilizando OpenStreetMap. Es una plataforma de tutoría y empoderamiento profesional para aquellos con pasión por los SIG y la cartografía. Es una comunidad de voluntarios para la creación de datos geoespaciales, la recopilación de datos de campo y el mapeo. El equipo fue cofundado por Victor N. Sunday (el mentor del equipo) y el profesor J.U. Ogbonna, el coordinador del equipo y el asesor de la facultad. AbsuMapperTeam es un afiliado de UniiqueMappersTeam-Port Harcourt. El equipo apoya el desarrollo sostenible utilizando tecnología geoespacial."
+    extendedDescription: "AbsuMappersTeam es un equipo voluntario de entusiastas de la cartografía que utiliza OpenStreetMap, los SIG y otras tecnologías geoespaciales de código abierto para resolver problemas. Está dedicado a la respuesta ante desastres mediante OpenStreetMap. Es una plataforma de mentoría profesional y desarrollo de capacidades para quienes sienten pasión por los SIG y el mapeo. Es una comunidad de voluntarios que crean datos geoespaciales, recopilan datos sobre el terreno y realizan tareas de mapeo. El equipo fue cofundado por Victor N. Sunday (mentor del equipo) y el profesor J. U. Ogbonna, coordinador del equipo y asesor académico. AbsuMappersTeam está afiliado a UniiqueMappersTeam-Port Harcourt. El equipo trabaja para apoyar el desarrollo sostenible mediante el uso de tecnología geoespacial."
   ym-African-Methodist-Episcopal-University:
     name: YouthMappers-AMEU
     description: Capítulo de YouthMappers en la Universidad Episcopal Metodista Africana
@@ -1325,6 +1333,9 @@ es:
     name: SMCoSE YouthMappers
     description: El capítulo de YouthMappers en la Universidad de Agricultura de Sokoine
     extendedDescription: "Un capítulo que comprende estudiantes de ciencias ambientales y administración y estudios de geografía en el departamento de geografía, utilizaremos técnicas de mapeo, basadas en conceptos y teorías de sistemas, que pueden utilizarse para facilitar, explorar y captar las diferentes comprensiones de las relaciones, perspectivas y límites involucrados en la sostenibilidad ambiental para obtener una comprensión más completa del concepto y desarrollar planes de acción."
+  ym-Srinakharinwirot-University:
+    name: YouthMappers en Bangkok
+    description: Capítulo de YouthMappers en la Universidad Srinakharinwirot
   ym-St.-Augustine-International-University:
     name: YouthMappers en la Universidad Internacional St. Augustine
     description: Capítulo de YouthMappers en la Universidad Internacional St. Augustine

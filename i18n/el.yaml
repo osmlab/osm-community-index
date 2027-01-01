@@ -290,6 +290,8 @@ el:
       description: Ακολουθήστε μας στο X
     url:
       name: "{community}"
+    viber:
+      name: "{community} στο Viber"
     whatsapp:
       name: "{community} στο WhatsApp"
       description: Γίνετε μέλος της κοινότητάς μας στην ομαδική συνομιλία στο WhatsApp
@@ -335,6 +337,8 @@ el:
     description: Ενημερωτικό δελτίο της Βελγικής κοινότητας
   bg-wiki:
     description: Σελίδα Wikiproject για Βουλγαρία
+  BKK-wiki:
+    description: "{community} Wiki σελίδα"
   bo-facebook-group:
     name: "{community} Ομάδα Facebook"
   bo-matrix:
@@ -558,8 +562,6 @@ el:
     description: "Είμαστε απλά ένα tweet μακριά: {url}"
   osm-india-wiki:
     description: "Όλα όσα χρειάζεται να ξέρετε για την χαρτογράφηση στην Ινδία: {url}"
-  osm-iran-telegram:
-    extendedDescription: "Είστε ευπρόσδεκτοι να εγγραφείτε στο κανάλι μας στο Telegram στη διεύθυνση {url}. Έχουμε επίσης μια υπερομάδα πολλών OSMers που ενδιαφέρονται για το Ιράν. Βρείτε τον σύνδεσμο της στο βιογραφικό του καναλιού."
   OSM-japan-discord:
     description: "Ένας χώρος εργασίας στο Discord για την κοινότητα του OSM Ιαπωνία: {url}"
   OSM-japan-facebook:
@@ -623,6 +625,8 @@ el:
     description: Ιστότοπος χάρτη του OpenStreetMap με εργαλεία στη Σλοβακία και γύρω περιοχές
   talk-mg:
     description: "Τοποθεσία για τους συνδρομητές του OpenStreetMap, τις κοινότητες και τους χρήστες στη Μαδαγασκάρη για συμμετοχή και συζήτηση."
+  th-wiki:
+    description: "{community} Wiki σελίδα"
   tn-facebook-group:
     name: "{community} Ομάδα Facebook"
   tw-slack:
