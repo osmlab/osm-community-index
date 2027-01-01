@@ -41,4 +41,5 @@ Revisit if hidden `any` values creep back in, or once agent-practices adopts it.
 
 JSTS does all the build-time geometry work, so we don't need a separate small package for each task. It's a dev dependency only.
 - `scripts/round_geometry.ts` and its tests are copied from name-suggestion-index ([#13553](https://github.com/osmlab/name-suggestion-index/pull/13553)), so make changes in both. Plain rounding can turn a valid polygon into an invalid one, so it repairs the geometry, and fails the build if that would change the area by more than 1%.
+- `generateCombined()` uses it too, for features that include point-radius circles, because location-conflation 5 stopped rounding them. Country shapes are left alone: they already have short coordinates, and `roundGeometry()` would only change the order of the points in many of them.
 - `scripts/measure_geometry.ts` is only for the "small area" warning. JSTS is planar, so it measures area in an equal-area projection. Results are about 0.2% smaller than `@mapbox/geojson-area` gave, because that uses the equatorial radius instead of the authalic one.

@@ -556,6 +556,10 @@ async function prettifyFile(file: string, object: unknown, contents: string): Pr
  * Each embedded resource also gets a `resolved` property populated by
  * {@link resolveStrings}, so consumers don't need the defaults table.
  *
+ * Areas are rounded to 2 decimals, and the geometry of any locationSet with a
+ * point-radius circle is rounded to 5 (see {@link roundGeometry}), because
+ * location-conflation returns both at full precision.
+ *
  * @param loco - LocationConflation instance pre-loaded with the feature collection.
  * @returns A FeatureCollection shaped like:
  * ```
@@ -590,7 +594,12 @@ function generateCombined(loco: LocationConflation): GeoJSON.FeatureCollection {
     let keepFeature = keepFeatures[featureID];
     if (!keepFeature) {
       const clone = structuredClone(feature);
-      keepFeature = { ...clone, properties: { ...clone.properties, resources: {} } };
+      const { include = [], exclude = [] } = resource.locationSet;
+      if ([...include, ...exclude].some(Array.isArray)) {
+        clone.geometry = roundGeometry(clone.geometry);
+      }
+      const area = Number(clone.properties.area.toFixed(2));
+      keepFeature = { ...clone, properties: { ...clone.properties, area, resources: {} } };
       keepFeatures[featureID] = keepFeature;
     }
 
