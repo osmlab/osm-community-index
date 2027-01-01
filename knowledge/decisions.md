@@ -37,6 +37,14 @@ Held off for now because:
 
 Revisit if hidden `any` values creep back in, or once agent-practices adopts it.
 
+## Short lint config (January 2027)
+
+`.oxlintrc.json` lists only what differs from oxlint's defaults and could matter here, so it's shorter than the ones in our other projects. Left out on purpose:
+- Rules for mistakes that `tsc` reports: `no-fallthrough`, `no-implied-eval`.
+- Rules that another rule makes pointless: `block-scoped-var` (`no-var`), `no-extra-label` and `no-label-var` (`no-labels`), `no-eq-null` (`eqeqeq`).
+- Rules for classes, accessors and old JavaScript patterns (`no-proto`, `no-new-wrappers`, `prefer-rest-params`, …), which this code doesn't use. If we start using classes, consider adding those back.
+- `env` and `globals`: they only matter for `no-undef`, which is off because `tsc` covers it, and for reassigning globals.
+
 ## JSTS for geometry work in the build (December 2026)
 
 JSTS does all the build-time geometry work, so we don't need a separate small package for each task. It's a dev dependency only.
